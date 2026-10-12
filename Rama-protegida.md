@@ -20,4 +20,6 @@ El Pull Request hacia `main` queda con el botón de *merge* bloqueado.
 
 ![PR bloqueado](images/pr-bloqueado.png)
 
+![PR abierto con el check en rojo](images/pr-abierto-en-rojo.png)
+
 El PR #1 muestra el check requerido `CI / Build, pruebas y cobertura` fallando y el botón *Merge pull request* deshabilitado.
