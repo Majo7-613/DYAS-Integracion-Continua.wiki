@@ -7,7 +7,7 @@ Ruleset `proteger-main` (Settings → Rules → Rulesets):
 - **Require a pull request before merging**
 - **Require status checks to pass** → `Build, pruebas y cobertura`
 
-![captura ruleset](...)
+![Ruleset proteger-main](images/ruleset.png)
 
 **Prueba del bloqueo.** En la rama `prueba-rama-protegida` se cambió en `ConceptoTest` el resultado esperado para 5.0 a `Sobresaliente`. El pipeline falla con:
 
@@ -18,4 +18,6 @@ Ruleset `proteger-main` (Settings → Rules → Rulesets):
 
 El Pull Request hacia `main` queda con el botón de *merge* bloqueado.
 
-![captura PR bloqueado](...)
+![PR bloqueado](images/pr-bloqueado.png)
+
+El PR #1 muestra el check requerido `CI / Build, pruebas y cobertura` fallando y el botón *Merge pull request* deshabilitado.
